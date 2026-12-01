@@ -28,4 +28,4 @@ Once the Smart Role connector is connected and this plugin is enabled, just ask 
 
 ## License
 
-MIT, see LICENSE.
+MIT, see LICENSE file.
