@@ -1,7 +1,7 @@
 {
   "name": "smart-role-roleplay-skills",
-  "description": "Build consistent, high-quality virtual customers, soft skills, and roleplay scenarios in Smart Role. Use alongside the Smart Role MCP connector.",
-  "version": "1.0.0",
+  "description": "Build consistent, high-quality virtual customers, soft skills, and roleplay scenarios in Smart Role. Includes the Smart Role MCP server.",
+  "version": "1.0.1",
   "author": {
     "name": "Smart Role",
     "email": "support@smartrole.ai",
